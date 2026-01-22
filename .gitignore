@@ -1,0 +1,65 @@
+# ====================================
+# Node / Dependencies
+# ====================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ====================================
+# Build / Output
+# ====================================
+dist/
+build/
+out/
+
+# ====================================
+# Environment / Secrets
+# ====================================
+.env
+.env.*
+!.env.example
+
+# ====================================
+# Editor / System Files
+# ====================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# ====================================
+# Cache / Temp
+# ====================================
+.cache/
+.tmp/
+coverage/
+*.log
+
+# ====================================
+# OS / Metadata
+# ====================================
+*.orig
+*.bak
+*.old
+
+# ====================================
+# TypeScript
+# ====================================
+*.tsbuildinfo
+
+# ====================================
+# PostCSS & Tailwind temporary files
+# ====================================
+# (Keep only your real configs)
+🌄 postcss.config.cjs
+🌄 tailwind.config.cjs
+
+# If those weird emoji files are not valid configs, ignore them:
+"\360\237\223\204 postcss.config.cjs"
+"\360\237\223\204 tailwind.config.cjs"
